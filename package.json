@@ -1,5 +1,5 @@
 {
   "devDependencies": {
-    "@expo/cli": "^0.10.14"
+    "@expo/cli": "^54.0.23"
   }
 }
